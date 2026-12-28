@@ -1,0 +1,9 @@
+Employee_ID,Name,City,Department,Salary
+101,Ravi,Chennai,IT,30000
+102,Priya,Bangalore,HR,25000
+103,Kumar,Chennai,Finance,35000
+104,Divya,Coimbatore,IT,40000
+105,Arun,Chennai,Sales,28000
+106,Meena,Madurai,HR,32000
+107,Suresh,Bangalore,IT,45000
+108,Anitha,Chennai,Finance,38000
